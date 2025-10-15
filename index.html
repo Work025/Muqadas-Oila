@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="uz">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mexrli-Oila</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg1: #fffaf0;
+            --bg2: #fff0f5;
+            --accent: #ff9aa2;
+            --muted: #7a6f75;
+            --card: rgba(255, 255, 255, 0.8);
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Poppins', system-ui, Segoe UI, Roboto, Arial;
+            background: linear-gradient(120deg, var(--bg1), var(--bg2));
+            color: #2b2b2b;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 20px
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            gap: 18px
+        }
+
+        .logo {
+            width: 76px;
+            height: 76px;
+            border-radius: 18px;
+            background: linear-gradient(135deg, #ffd1dc, #ffe6f0);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            color: #8b3b4a;
+            box-shadow: 0 6px 18px rgba(139, 59, 74, 0.08)
+        }
+
+        .site-title {
+            font-size: 28px;
+            margin: 0
+        }
+
+        .site-sub {
+            color: var(--muted);
+            margin-top: 4px;
+            font-size: 14px
+        }
+
+        .hero {
+            margin-top: 18px;
+            background: var(--card);
+            padding: 22px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04)
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 320px;
+            gap: 18px;
+            align-items: center
+        }
+
+        .hero h1 {
+            margin: 0;
+            font-size: 32px;
+            color: #7b2f3b
+        }
+
+        .hero p {
+            margin: 10px 0 0;
+            color: var(--muted);
+            line-height: 1.6
+        }
+
+        .soft-words {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 12px
+        }
+
+        .pill {
+            display: inline-block;
+            padding: 8px 12px;
+            border-radius: 999px;
+            background: linear-gradient(90deg, #fff6f7, #fff0f3);
+            color: #7b2f3b;
+            font-weight: 600
+        }
+
+        .card {
+            background: transparent;
+            padding: 14px;
+            border-radius: 12px
+        }
+
+        .family-photo {
+            width: 100%;
+            height: 220px;
+            border-radius: 12px;
+            object-fit: cover;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06)
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            margin-top: 18px
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 140px;
+            object-fit: cover;
+            border-radius: 12px
+        }
+
+        .quote {
+            margin-top: 18px;
+            padding: 14px;
+            border-radius: 12px;
+            background: linear-gradient(90deg, #fff6f7, #fff0f3);
+            color: #7b2f3b;
+            font-weight: 500
+        }
+
+        footer {
+            margin-top: 26px;
+            padding: 12px;
+            text-align: center;
+            color: var(--muted);
+            font-size: 14px
+        }
+
+        @media (max-width:900px) {
+            .hero-grid {
+                grid-template-columns: 1fr
+            }
+
+            .gallery {
+                grid-template-columns: repeat(2, 1fr)
+            }
+        }
+
+        @media (max-width:520px) {
+            .gallery {
+                grid-template-columns: 1fr
+            }
+
+            .logo {
+                width: 60px;
+                height: 60px
+            }
+
+            .site-title {
+                font-size: 22px
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <div class="logo">MO</div>
+            <div>
+                <h2 class="site-title">Mexrli-Oila</h2>
+                <div class="site-sub">Bizning uyingiz — mehr, tinchlik va iliqlik makoni</div>
+            </div>
+        </header>
+
+        <!-- Hero -->
+        <section class="hero">
+            <div class="hero-grid">
+                <div>
+                    <h1>Mehr bilan bog‘langan qalblar</h1>
+                    <p>"Mexrli-Oila" — bu har bir aʼzo uchun mehr va qo'llab-quvvatlash manbai. Bu yerda kulgi,
+                        esdaliklar va birga o'sish bor. Quyida sizga iliq so'zlar va oilaviy lahzalar jamlangan.</p>
+
+                    <div class="soft-words">
+                        <span class="pill">Mehr — qalbning isishi.</span>
+                        <span class="pill">Sabr — oilaning poydevori.</span>
+                        <span class="pill">Qulaylik — uyimizning muhri.</span>
+                        <span class="pill">Kulgi — kunlarimizni porlatadi.</span>
+                    </div>
+
+                    <div class="quote">"Oilamiz — bizning eng katta boyligimiz. Har bir mehrli so'z bir javhar, har bir
+                        tabassum esa uyimizni yoritadi."</div>
+                </div>
+
+                <div class="card">
+                    <!-- Replace these images with your own family photos. -->
+                    <img class="family-photo"
+                        src="https://st2.depositphotos.com/2234518/5181/i/450/depositphotos_51818167-stock-photo-family-portrait-with-thumbs-up.jpg"
+                        alt="Family smiling together">
+                    <div style="margin-top:10px;color:var(--muted);font-size:13px">Rasmlarni o'zingizning oilaviy
+                        suratlaringizga almashtiring — bu sayt shaxsiy va iliq bo'lishi uchun.</div>
+                </div>
+            </div>
+
+            <!-- Gallery -->
+            <div class="gallery" aria-label="Oilaviy suratlar galereyasi">
+                <img src="https://as1.ftcdn.net/jpg/05/01/89/28/1000_F_501892866_14YM3juhXzaSkqEUmSRshyKUlcFqtotR.jpg"
+                    alt="Parents walking with child">
+                <img src="https://media.istockphoto.com/id/1845490220/photo/mother-and-baby-share-a-moment-of-love.jpg?s=612x612&w=0&k=20&c=jgY4h3XXdm4KtwSdR9xvU_ACPJpsEtzZ3fgpYPrSVpI="
+                    alt="Child playing in park">
+                <img src="https://img.freepik.com/free-photo/father-son-having-good-time-park_23-2148684657.jpg?semt=ais_hybrid&w=740&q=80"
+                    alt="Cozy family moment">
+            </div>
+
+        </section>
+
+        <!-- About / Soft words block -->
+        <section style="margin-top:18px;background:var(--card);padding:16px;border-radius:12px">
+            <h3 style="margin:0;color:#7b2f3b">Iliq so'zlar — mehringizni ifoda eting</h3>
+            <p style="color:var(--muted);margin-top:8px;line-height:1.6">Quyidagi jumlalarni oilangiz bilan baham
+                ko'ring yoki ularni sahifaga o'zgartiring: </p>
+            <ul style="color:var(--muted);line-height:1.8">
+                <li>Har kunimiz — bir-birimizga berilgan inoyat.</li>
+                <li>Uyimizda tinchlik, ko'ngil tozaligi va mehr bor.</li>
+                <li>Siz bilan o'tgan har bir lahza — mening eng qadrli xazinam.</li>
+                <li>Qiyinchiliklarda birga bo'lish — bizning kuchimiz.</li>
+            </ul>
+        </section>
+
+        <footer>
+            <div>© Mexrli-Oila — Mehr bilan yaratilgan. Sahifani o'zingizga moslab o'zgartiring.</div>
+        </footer>
+    </div>
+
+    <!--
+    Qo'llanma:
+    - Suratlarni o'zingizning fayllaringizga almashtirish uchun <img src="..."> atributini yangilang.
+    - Agar xohlasangiz, men bu faylni React yoki WordPress uchun moslashtirib beraman.
+  -->
+</body>
+
+</html>
